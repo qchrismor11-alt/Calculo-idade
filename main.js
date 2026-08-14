@@ -34,4 +34,4 @@ adicionar.onclick = addnum
 subtrair.onclick = subnum 
 multiplicar.onclick = multnum
 dividir.onclick = divnum
-clear.onclick = clearres
+clear.onclick = clearresult
